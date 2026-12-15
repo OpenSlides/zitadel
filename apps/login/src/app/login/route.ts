@@ -80,10 +80,10 @@ async function magicLogin(authRequestId: string, token: string): Promise<string>
       session: { sessionId: created.sessionId, sessionToken: checked.sessionToken },
     });
 
-    if (meetingId != "" && meetingId != "0") {
+    /*if (meetingId != "" && meetingId != "0") {
       const callbackWithMeetingUrl = callbackUrl + "/" + meetingId + "/";
       return callbackWithMeetingUrl;
-    }
+    }*/
 
     return callbackUrl;
   }finally {
